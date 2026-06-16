@@ -26,8 +26,3 @@ Se realizó una limpieza exhaustiva eliminando outliers en variables críticas c
 
 ### 3. Predicción de Riesgo (Clasificación)
 Se implementó una **Regresión Logística** para predecir la probabilidad de sufrir una enfermedad coronaria (`TenYearCHD`) a 10 años, identificando los factores de riesgo más ponderantes.
-
-## Cómo ejecutar este proyecto
-1. Clona el repositorio.
-2. Instala las dependencias: `pip install pandas matplotlib seaborn statsmodels`.
-3. Ejecuta el notebook `Prueba-Modulo3.ipynb`.
